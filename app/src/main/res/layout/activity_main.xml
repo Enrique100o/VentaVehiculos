@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- TITULO -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="VENTA DE CARROS Y MOTOS"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="20dp" />
+
+
+        <!-- CARRO 1 -->
+
+        <ImageView
+            android:id="@+id/imgCarro1"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/carro1"
+            android:scaleType="centerCrop" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Toyota Corolla"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Precio: $80.000.000" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Motor: 2.0L" />
+
+        <Button
+            android:id="@+id/btnCarro1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Escuchar sonido" />
+
+
+        <!-- CARRO 2 -->
+
+        <ImageView
+            android:id="@+id/imgCarro2"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginTop="20dp"
+            android:src="@drawable/carro2"
+            android:scaleType="centerCrop" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Chevrolet Camaro"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Precio: $150.000.000" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Motor: 6.2L" />
+
+        <Button
+            android:id="@+id/btnCarro2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Escuchar sonido" />
+
+
+        <!-- MOTO 1 -->
+
+        <ImageView
+            android:id="@+id/imgMoto1"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginTop="20dp"
+            android:src="@drawable/moto1"
+            android:scaleType="centerCrop" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Yamaha MT-07"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Precio: $45.000.000" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cilindraje: 689cc" />
+
+        <Button
+            android:id="@+id/btnMoto1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Escuchar sonido" />
+
+
+        <!-- MOTO 2 -->
+
+        <ImageView
+            android:id="@+id/imgMoto2"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginTop="20dp"
+            android:src="@drawable/moto2"
+            android:scaleType="centerCrop" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kawasaki Ninja"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Precio: $60.000.000" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cilindraje: 636cc" />
+
+        <Button
+            android:id="@+id/btnMoto2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Escuchar sonido" />
+
+
+        <!-- MOTO 3 -->
+
+        <ImageView
+            android:id="@+id/imgMoto3"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginTop="20dp"
+            android:src="@drawable/moto3"
+            android:scaleType="centerCrop" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Honda CB500"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Precio: $35.000.000" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cilindraje: 471cc" />
+
+        <Button
+            android:id="@+id/btnMoto3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Escuchar sonido" />
+
+    </LinearLayout>
+
+</ScrollView>
